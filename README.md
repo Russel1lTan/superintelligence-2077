@@ -14,6 +14,10 @@
 
 ### Showcase
 
+**Gameplay: bomber drone light-cone detection.** The cone turns red when the player enters it, and the drone switches from patrol to chase and bomb-drop. This is a capture from my development build.
+
+<img src="portfolio/gameplay-drone-detection.gif" width="600" alt="Bomber drone detecting the player in gameplay">
+
 **Final boss** (chase, drone spawning, touch-kill and black-hole effect). The animations are mine, and so is the gameplay code behind them.
 
 <p>
