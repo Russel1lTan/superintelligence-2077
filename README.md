@@ -5,6 +5,8 @@
 
 **Stack:** Java · libGDX · JUnit · JaCoCo · SonarCloud · GitHub Actions
 
+**My footprint in the team repository** (from GitHub's contributor graph): 32 commits, +18,619 / −7,359 lines, with most of the work in the September–October sprints.
+
 ### What I built
 - **Bomber Drone enemy AI.** I wrote the component-based tasks `BombPatrolTask`, `BombChaseTask` and `BombDropTask`, added light-cone player detection, and built an auto-bomber variant that the boss spawns.
 - **Final boss combat.** I wrote `BossLaserAttack` (a laser shower with cooldowns), `BossTouchKillComponent` and the drone-spawning attack.
