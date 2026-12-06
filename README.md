@@ -14,7 +14,7 @@
 
 ### Showcase
 
-**Gameplay: bomber drone light-cone detection.** The cone turns red when the player enters it, and the drone switches from patrol to chase and bomb-drop. This is a capture from my development build.
+**Gameplay: bomber drone light-cone detection.** The cone turns from blue to red while the player is inside it. This is a capture from an early development build.
 
 <img src="portfolio/gameplay-drone-detection.gif" width="600" alt="Bomber drone detecting the player in gameplay">
 
