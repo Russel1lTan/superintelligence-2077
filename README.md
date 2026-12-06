@@ -12,6 +12,35 @@
 - **Animation and art pipeline.** All drone, boss, projectile and particle animations (including a black-hole effect) are mine. I drew them in Piskel, packed them into TexturePacker atlases and integrated them into the game.
 - **Quality and integration.** I wrote `ProjectileFactoryTest`, `ExplosionFactoryTest` and other JUnit tests, checked JaCoCo coverage before every PR, and cleaned up SonarCloud code smells. I also resolved cross-team merge conflicts and added a GitHub Actions workflow for macOS builds.
 
+### Showcase
+
+**Final boss** (chase, drone spawning, touch-kill and black-hole effect). The animations are mine, and so is the gameplay code behind them.
+
+<p>
+<img src="portfolio/boss-chase.gif" width="160" alt="Boss chase">
+<img src="portfolio/boss-spawn-drone.gif" width="160" alt="Boss spawning drones">
+<img src="portfolio/boss-touch-kill.gif" width="160" alt="Boss touch kill">
+<img src="portfolio/blackhole.gif" width="160" alt="Black hole effect">
+</p>
+
+**Bomber drone** (chase, bomb drop and explosion):
+
+<p>
+<img src="portfolio/drone-chase.gif" width="120" alt="Drone chase">
+<img src="portfolio/drone-drop-bomb.gif" width="120" alt="Drone dropping bomb">
+<img src="portfolio/bomb-explosion.gif" width="120" alt="Bomb explosion">
+</p>
+
+**Enemy system design.** I planned the component and task structure before implementing it:
+
+<img src="portfolio/enemy-system-design.png" width="720" alt="Enemy system design diagram">
+
+<details><summary>Texture atlases packed with TexturePacker</summary>
+
+<img src="portfolio/boss-atlas.png" width="720" alt="Boss atlas">
+<img src="portfolio/drone-atlas.png" width="720" alt="Drone atlas">
+</details>
+
 ### Links
 - [My commits in the team repository](https://github.com/UQcsse3200/2025-studio-2/commits?author=Russel1lTan)
 - [Playable release](https://github.com/UQcsse3200/2025-studio-2/releases/tag/latest)
